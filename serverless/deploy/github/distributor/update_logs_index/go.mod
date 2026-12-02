@@ -1,6 +1,6 @@
 module github.com/google/trillian-examples/serverless/deploy/github/distributor/update_logs_index
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/golang/glog v1.0.0
@@ -9,7 +9,4 @@ require (
 	gopkg.in/yaml.v2 v2.4.0
 )
 
-require (
-	github.com/transparency-dev/formats v0.0.0-20230124125735-2da9e2580a26 // indirect
-	golang.org/x/crypto v0.5.0 // indirect
-)
+require github.com/transparency-dev/formats v0.0.0-20230124125735-2da9e2580a26 // indirect
